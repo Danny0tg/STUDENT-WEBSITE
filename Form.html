@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Student registration portal</title>
+    
+</head>
+<body>
+    <div class="form-container">
+        <div class="form-header">
+            <h1>Student Registration</h1>
+            <p>Begin the first step to your future </p>
+        
+        </div>
+        <form id="StudentRegistrationForm" action="#" method="post">
+            <div class="input-group full width">
+                <label>Full name<span style="color:aqua;">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="Full name" required>
+                
+            </div>
+            <br>
+            <div class="input-group">
+                <label> Email Address </label>
+                <input type="email" id="email" name="email" placeholder="student@university.com" required>
+
+            </div>
+             <br>
+            <div class="input-group">
+                <label> Gender <span style="color :aqua;">*</span></label>
+                <div class="radio-group" id="genderGroup">
+                    <label class="radio-option">
+                        <input type="radio" name="gender" value="Female"> Female
+                    
+                    </label>
+                    <label class="radio option">
+                        <input type="radio" name="gender" value="Male">Male
+                    </label>
+                
+                        <label class="radio option">
+                            <input type="radio" name="gender" value="Non binary">Non-binaary
+                        </label>
+                        <label class="radio option">
+                            <input type="radio" name="gender" value="Prefer not to say"> Prefer not to say
+                        </label>
+
+                    
+                </div>
+ <br>
+            </div>
+            <div class="input group">
+                <label>Department</label>
+                <select id="department" name="department">
+                    <option value=""disable selected>- Select your department -</option>
+                    <option value="Computer science">Computer Science</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="Business Administration">Business administration</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="Humanities">Humanities</option>
+                    <option value="Life sciences">Life Sciences</option>
+                </select>
+            </div>
+             <br>
+            <div class="input group">
+                <label>Current Semester</label>
+                <select id="Semester" name="semester">
+                    <option value="">-Semester-</option>
+                    <option value="1">1st Semester</option>
+                    <option value="2">2nd Semester</option>
+                    <option value="3">3rd Semester</option>
+                    <option value="4">4th Semester</option>
+                    <option value="5">5th Semester</option>
+                    <option value="6">6th Semester</option>
+                    <option value="7">7th Semester</option>
+                    <option value="8">8th Semester</option>
+                    
+                </select>
+            
+            </div>
+             <br>
+            <div class="input-group">
+                <label>Enrollment ID </label>
+                <input type="text" id="enrollmentId" name="enrollmentId" placeholder="CS/2026/101" required>
+
+            </div>
+
+        </form>
+    </div>
+    
+</body>
+</html>
